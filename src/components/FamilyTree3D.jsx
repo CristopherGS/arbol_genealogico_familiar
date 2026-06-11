@@ -282,13 +282,18 @@ export default function FamilyTree3D() {
   const [slideIndex, setSlideIndex] = useState(0)
   const [slideMode, setSlideMode] = useState(false)
   const [audioBlocked, setAudioBlocked] = useState(false)
+  const [secondsPerSlide, setSecondsPerSlide] = useState(() => {
+    const saved = Number(window.localStorage.getItem('slideSeconds'))
+    if (saved >= 2 && saved <= 30) return saved
+    return data.presentation?.secondsPerPerson || 6
+  })
+  const [remaining, setRemaining] = useState(0)
 
   const people = data.people
   const unions = data.unions || []
   const positions = useMemo(() => computeLayout(people, unions), [people, unions])
   const edges = useMemo(() => buildEdges(people, unions), [people, unions])
   const slides = useMemo(() => buildSlides(people, unions), [people, unions])
-  const secondsPerPerson = data.presentation?.secondsPerPerson || 6
   const peopleById = useMemo(() => new Map(people.map((p) => [p.id, p])), [people])
 
   const activeSlide = slideMode ? slides[slideIndex % slides.length] : null
@@ -335,7 +340,7 @@ export default function FamilyTree3D() {
     return boxFromPositions(slidePositions)
   }, [activeSlide, positions])
 
-  // Avance automático de la presentación; las familias duran más tiempo
+  // Avance automático con cuenta regresiva; las familias duran más tiempo
   useEffect(() => {
     if (!isPlaying || !slides.length) return undefined
 
@@ -344,15 +349,31 @@ export default function FamilyTree3D() {
     setSelected(peopleById.get(slide.headId) || null)
 
     const seconds = slide.type === 'family'
-      ? secondsPerPerson * 1.8
-      : secondsPerPerson
+      ? secondsPerSlide * 1.8
+      : secondsPerSlide
 
-    const timeout = window.setTimeout(() => {
-      setSlideIndex((current) => (current + 1) % slides.length)
-    }, seconds * 1000)
+    const endAt = Date.now() + seconds * 1000
+    setRemaining(seconds)
 
-    return () => window.clearTimeout(timeout)
-  }, [isPlaying, slides, slideIndex, secondsPerPerson, peopleById])
+    const tick = window.setInterval(() => {
+      const left = Math.max(0, (endAt - Date.now()) / 1000)
+      setRemaining(left)
+      if (left <= 0) {
+        window.clearInterval(tick)
+        setSlideIndex((current) => (current + 1) % slides.length)
+      }
+    }, 100)
+
+    return () => window.clearInterval(tick)
+  }, [isPlaying, slides, slideIndex, secondsPerSlide, peopleById])
+
+  function changeSpeed(delta) {
+    setSecondsPerSlide((current) => {
+      const next = Math.min(30, Math.max(2, current + delta))
+      window.localStorage.setItem('slideSeconds', String(next))
+      return next
+    })
+  }
 
   useEffect(() => {
     const audio = audioRef.current
@@ -396,6 +417,9 @@ export default function FamilyTree3D() {
   }
 
   const currentSlide = slides[slideIndex % slides.length]
+  const currentDuration = currentSlide?.type === 'family'
+    ? secondsPerSlide * 1.8
+    : secondsPerSlide
 
   return (
     <div className="canvas-wrap">
@@ -544,6 +568,26 @@ export default function FamilyTree3D() {
                 ? roleLabel(selected)
                 : `${slides.length} momentos · familias completas al final`}
           </span>
+        </div>
+        {isPlaying && currentDuration > 0 ? (
+          <div className="countdown" title="Tiempo para el siguiente cambio">
+            <svg viewBox="0 0 36 36" aria-hidden="true">
+              <circle className="ring-bg" cx="18" cy="18" r="15.5" />
+              <circle
+                className="ring-fg"
+                cx="18"
+                cy="18"
+                r="15.5"
+                strokeDasharray={`${(remaining / currentDuration) * 97.4} 97.4`}
+              />
+            </svg>
+            <span>{Math.ceil(remaining)}</span>
+          </div>
+        ) : null}
+        <div className="speed-control" title="Segundos por diapositiva (las familias duran casi el doble)">
+          <button type="button" onClick={() => changeSpeed(-1)} aria-label="Más rápido">−</button>
+          <span>{secondsPerSlide}s</span>
+          <button type="button" onClick={() => changeSpeed(1)} aria-label="Más lento">+</button>
         </div>
       </section>
 
