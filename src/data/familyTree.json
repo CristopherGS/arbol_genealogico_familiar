@@ -1,0 +1,822 @@
+{
+  "presentation": {
+    "secondsPerPerson": 7,
+    "music": "/audio/fondo-presentacion.mp3"
+  },
+  "people": [
+    {
+      "id": "felix-de-la-cruz-garcia",
+      "name": "Félix",
+      "surname": "de la Cruz García",
+      "born": null,
+      "died": null,
+      "gender": "M",
+      "generation": 0,
+      "role": "Bisabuelo"
+    },
+    {
+      "id": "tomasa-puga-garcia",
+      "name": "Tomasa",
+      "surname": "Puga García",
+      "born": null,
+      "died": null,
+      "gender": "F",
+      "generation": 0,
+      "role": "Bisabuela"
+    },
+    {
+      "id": "jesus-segura-rosado",
+      "name": "Jesús",
+      "surname": "Segura Rosado",
+      "born": null,
+      "died": null,
+      "gender": "M",
+      "generation": 1,
+      "role": "Abuelo",
+      "photos": [
+        "/photos/Jesus Segura Rosado/img.png"
+      ]
+    },
+    {
+      "id": "engracia-de-la-cruz-garcia",
+      "name": "Engracia",
+      "surname": "de la Cruz García",
+      "born": null,
+      "died": null,
+      "gender": "F",
+      "generation": 1,
+      "role": "Abuela",
+      "parents": ["felix-de-la-cruz-garcia", "tomasa-puga-garcia"],
+      "photos": [
+        "/photos/Engracia de la Cruz Garcia/img.png",
+        "/photos/Engracia de la Cruz Garcia/img_1.png",
+        "/photos/Engracia de la Cruz Garcia/img_2.png"
+      ]
+    },
+    {
+      "id": "antonio-segura-de-la-cruz",
+      "name": "Antonio",
+      "surname": "Segura de la Cruz",
+      "born": null,
+      "died": null,
+      "gender": "M",
+      "generation": 2,
+      "role": "Hijo",
+      "parents": ["jesus-segura-rosado", "engracia-de-la-cruz-garcia"],
+      "photos": [
+        "/photos/⁠Antonio Segura de la Cruz/img.png",
+        "/photos/⁠Antonio Segura de la Cruz/img_1.png"
+      ]
+    },
+    {
+      "id": "elsira-azucena-segura-de-la-cruz",
+      "name": "Elsira Azucena",
+      "surname": "Segura de la Cruz",
+      "born": null,
+      "died": null,
+      "gender": "F",
+      "generation": 2,
+      "role": "Hija",
+      "parents": ["jesus-segura-rosado", "engracia-de-la-cruz-garcia"],
+      "photos": [
+        "/photos/Elsira Azucena Segura de la Cruz/img.png",
+        "/photos/Elsira Azucena Segura de la Cruz/img_1.png",
+        "/photos/Elsira Azucena Segura de la Cruz/img_2.png",
+        "/photos/Elsira Azucena Segura de la Cruz/img_3.png"
+      ]
+    },
+    {
+      "id": "gilberto-segura-de-la-cruz",
+      "name": "Gilberto",
+      "surname": "Segura de la Cruz",
+      "born": null,
+      "died": null,
+      "gender": "M",
+      "generation": 2,
+      "role": "Hijo",
+      "parents": ["jesus-segura-rosado", "engracia-de-la-cruz-garcia"],
+      "photos": [
+        "/photos/Gilberto Segura de la Cruz/img.png",
+        "/photos/Gilberto Segura de la Cruz/img_1.png"
+      ]
+    },
+    {
+      "id": "gregorio-segura-de-la-cruz",
+      "name": "Gregorio",
+      "surname": "Segura de la Cruz",
+      "born": null,
+      "died": null,
+      "gender": "M",
+      "generation": 2,
+      "role": "Hijo",
+      "parents": ["jesus-segura-rosado", "engracia-de-la-cruz-garcia"],
+      "photos": [
+        "/photos/Gregorio Segura de la Cruz/img.png",
+        "/photos/Gregorio Segura de la Cruz/img_1.png",
+        "/photos/Gregorio Segura de la Cruz/img_2.png",
+        "/photos/Gregorio Segura de la Cruz/img_3.png",
+        "/photos/Gregorio Segura de la Cruz/img_4.png",
+        "/photos/Gregorio Segura de la Cruz/img_5.png",
+        "/photos/Gregorio Segura de la Cruz/img_6.png"
+      ]
+    },
+    {
+      "id": "jesus-segura-de-la-cruz",
+      "name": "Jesús",
+      "surname": "Segura de la Cruz",
+      "born": null,
+      "died": null,
+      "gender": "M",
+      "generation": 2,
+      "role": "Hijo",
+      "parents": ["jesus-segura-rosado", "engracia-de-la-cruz-garcia"],
+      "photos": [
+        "/photos/Jesús Segura de la Cruz/img.png",
+        "/photos/Jesús Segura de la Cruz/img_1.png"
+      ]
+    },
+    {
+      "id": "jose-victor-segura-de-la-cruz",
+      "name": "José Víctor",
+      "surname": "Segura de la Cruz",
+      "born": null,
+      "died": null,
+      "gender": "M",
+      "generation": 2,
+      "role": "Hijo",
+      "parents": ["jesus-segura-rosado", "engracia-de-la-cruz-garcia"],
+      "photos": [
+        "/photos/José Víctor Segura de la Cruz/img.png",
+        "/photos/José Víctor Segura de la Cruz/img_1.png",
+        "/photos/José Víctor Segura de la Cruz/img_2.png"
+      ]
+    },
+    {
+      "id": "luz-oralia-segura-de-la-cruz",
+      "name": "Luz Oralia",
+      "surname": "Segura de la Cruz",
+      "born": null,
+      "died": null,
+      "gender": "F",
+      "generation": 2,
+      "role": "Hija",
+      "parents": ["jesus-segura-rosado", "engracia-de-la-cruz-garcia"],
+      "photos": [
+        "/photos/Luz Oralia Segura de la Cruz/img.png",
+        "/photos/Luz Oralia Segura de la Cruz/img_1.png",
+        "/photos/Luz Oralia Segura de la Cruz/img_2.png"
+      ]
+    },
+    {
+      "id": "manuel-de-jesus-segura-de-la-cruz",
+      "name": "Manuel de Jesús",
+      "surname": "Segura de la Cruz",
+      "born": null,
+      "died": null,
+      "gender": "M",
+      "generation": 2,
+      "role": "Hijo",
+      "parents": ["jesus-segura-rosado", "engracia-de-la-cruz-garcia"],
+      "photos": [
+        "/photos/Manuel de Jesús Segura de la Cruz/img.png",
+        "/photos/Manuel de Jesús Segura de la Cruz/img_1.png",
+        "/photos/Manuel de Jesús Segura de la Cruz/img_2.png"
+      ]
+    },
+    {
+      "id": "waldemar-segura-de-la-cruz",
+      "name": "Waldemar",
+      "surname": "Segura de la Cruz",
+      "born": null,
+      "died": null,
+      "gender": "M",
+      "generation": 2,
+      "role": "Hijo",
+      "parents": ["jesus-segura-rosado", "engracia-de-la-cruz-garcia"],
+      "photos": [
+        "/photos/Waldemar Segura de la Cruz/img.png",
+        "/photos/Waldemar Segura de la Cruz/img_1.png"
+      ]
+    },
+    {
+      "id": "adelina-segura-de-la-cruz",
+      "name": "Adelina",
+      "surname": "Segura de la Cruz",
+      "born": null,
+      "died": null,
+      "gender": "F",
+      "generation": 2,
+      "role": "Hija",
+      "parents": ["jesus-segura-rosado", "engracia-de-la-cruz-garcia"]
+    },
+    {
+      "id": "juana-madrigal",
+      "name": "Juana",
+      "surname": "Madrigal",
+      "born": null,
+      "died": null,
+      "gender": "F",
+      "generation": 2,
+      "role": "Esposa de Antonio"
+    },
+    {
+      "id": "melvin-segura-madrigal",
+      "name": "Melvin",
+      "surname": "Segura Madrigal",
+      "born": null,
+      "died": null,
+      "gender": "M",
+      "generation": 3,
+      "role": "Nieto",
+      "parents": ["antonio-segura-de-la-cruz", "juana-madrigal"]
+    },
+    {
+      "id": "ottoniel-segura-madrigal",
+      "name": "Ottoniel",
+      "surname": "Segura Madrigal",
+      "born": null,
+      "died": null,
+      "gender": "M",
+      "generation": 3,
+      "role": "Nieto",
+      "parents": ["antonio-segura-de-la-cruz", "juana-madrigal"]
+    },
+    {
+      "id": "rebeca-castellanos",
+      "name": "Rebeca",
+      "surname": "Castellanos",
+      "born": null,
+      "died": null,
+      "gender": "F",
+      "generation": 2,
+      "role": "Esposa de Antonio"
+    },
+    {
+      "id": "antonio-segura-castellanos",
+      "name": "Antonio",
+      "surname": "Segura Castellanos",
+      "born": null,
+      "died": null,
+      "gender": "M",
+      "generation": 3,
+      "role": "Nieto",
+      "parents": ["antonio-segura-de-la-cruz", "rebeca-castellanos"]
+    },
+    {
+      "id": "mildred-segura-castellanos",
+      "name": "Mildred",
+      "surname": "Segura Castellanos",
+      "born": null,
+      "died": null,
+      "gender": "F",
+      "generation": 3,
+      "role": "Nieta",
+      "parents": ["antonio-segura-de-la-cruz", "rebeca-castellanos"]
+    },
+    {
+      "id": "walter-segura-castellanos",
+      "name": "Walter",
+      "surname": "Segura Castellanos",
+      "born": null,
+      "died": null,
+      "gender": "M",
+      "generation": 3,
+      "role": "Nieto",
+      "parents": ["antonio-segura-de-la-cruz", "rebeca-castellanos"]
+    },
+    {
+      "id": "marisol-segura-castellanos",
+      "name": "Marisol",
+      "surname": "Segura Castellanos",
+      "born": null,
+      "died": null,
+      "gender": "F",
+      "generation": 3,
+      "role": "Nieta",
+      "parents": ["antonio-segura-de-la-cruz", "rebeca-castellanos"]
+    },
+    {
+      "id": "maria-luz-najera",
+      "name": "María Luz",
+      "surname": "Najera",
+      "born": null,
+      "died": null,
+      "gender": "F",
+      "generation": 2,
+      "role": "Esposa de Antonio"
+    },
+    {
+      "id": "wilson-segura-najera",
+      "name": "Wilson",
+      "surname": "Segura Najera",
+      "born": null,
+      "died": null,
+      "gender": "M",
+      "generation": 3,
+      "role": "Nieto",
+      "parents": ["antonio-segura-de-la-cruz", "maria-luz-najera"]
+    },
+    {
+      "id": "henry-segura-najera",
+      "name": "Henry",
+      "surname": "Segura Najera",
+      "born": null,
+      "died": null,
+      "gender": "M",
+      "generation": 3,
+      "role": "Nieto",
+      "parents": ["antonio-segura-de-la-cruz", "maria-luz-najera"]
+    },
+    {
+      "id": "flor-de-maria-segura-najera",
+      "name": "Flor de María",
+      "surname": "Segura Najera",
+      "born": null,
+      "died": null,
+      "gender": "F",
+      "generation": 3,
+      "role": "Nieta",
+      "parents": ["antonio-segura-de-la-cruz", "maria-luz-najera"]
+    },
+    {
+      "id": "enrique-segura-alvarado",
+      "name": "Enrique",
+      "surname": "Segura Alvarado",
+      "born": null,
+      "died": null,
+      "gender": "M",
+      "generation": 3,
+      "role": "Nieto",
+      "parents": ["adelina-segura-de-la-cruz"]
+    },
+    {
+      "id": "julissa-segura-alvarado",
+      "name": "Julissa",
+      "surname": "Segura Alvarado",
+      "born": null,
+      "died": null,
+      "gender": "F",
+      "generation": 3,
+      "role": "Nieta",
+      "parents": ["adelina-segura-de-la-cruz"]
+    },
+    {
+      "id": "ofelia-pacay-de-segura",
+      "name": "Ofelia",
+      "surname": "Pacay de Segura",
+      "born": null,
+      "died": null,
+      "gender": "F",
+      "generation": 2,
+      "role": "Esposa de Manuel"
+    },
+    {
+      "id": "antonieta-segura-pacay",
+      "name": "Antonieta",
+      "surname": "Segura Pacay",
+      "born": null,
+      "died": null,
+      "gender": "F",
+      "generation": 3,
+      "role": "Nieta",
+      "parents": ["manuel-de-jesus-segura-de-la-cruz", "ofelia-pacay-de-segura"]
+    },
+    {
+      "id": "ricardo-marlon-segura-pacay",
+      "name": "Ricardo Marlon",
+      "surname": "Segura Pacay",
+      "born": null,
+      "died": null,
+      "gender": "M",
+      "generation": 3,
+      "role": "Nieto",
+      "parents": ["manuel-de-jesus-segura-de-la-cruz", "ofelia-pacay-de-segura"]
+    },
+    {
+      "id": "dianira-segura-pacay",
+      "name": "Dianira",
+      "surname": "Segura Pacay",
+      "born": null,
+      "died": null,
+      "gender": "F",
+      "generation": 3,
+      "role": "Nieta",
+      "parents": ["manuel-de-jesus-segura-de-la-cruz", "ofelia-pacay-de-segura"]
+    },
+    {
+      "id": "veronica-segura-pacay",
+      "name": "Verónica",
+      "surname": "Segura Pacay",
+      "born": null,
+      "died": null,
+      "gender": "F",
+      "generation": 3,
+      "role": "Nieta",
+      "parents": ["manuel-de-jesus-segura-de-la-cruz", "ofelia-pacay-de-segura"]
+    },
+    {
+      "id": "francis-segura-pacay",
+      "name": "Francis",
+      "surname": "Segura Pacay",
+      "born": null,
+      "died": null,
+      "gender": "F",
+      "generation": 3,
+      "role": "Nieta",
+      "parents": ["manuel-de-jesus-segura-de-la-cruz", "ofelia-pacay-de-segura"]
+    },
+    {
+      "id": "herminia-caal-de-segura",
+      "name": "Herminia",
+      "surname": "Caal de Segura",
+      "born": null,
+      "died": null,
+      "gender": "F",
+      "generation": 2,
+      "role": "Esposa de Gilberto"
+    },
+    {
+      "id": "vilma-segura-caal",
+      "name": "Vilma",
+      "surname": "Segura Caal",
+      "born": null,
+      "died": null,
+      "gender": "F",
+      "generation": 3,
+      "role": "Nieta",
+      "parents": ["gilberto-segura-de-la-cruz", "herminia-caal-de-segura"]
+    },
+    {
+      "id": "karla-segura-caal",
+      "name": "Karla",
+      "surname": "Segura Caal",
+      "born": null,
+      "died": null,
+      "gender": "F",
+      "generation": 3,
+      "role": "Nieta",
+      "parents": ["gilberto-segura-de-la-cruz", "herminia-caal-de-segura"]
+    },
+    {
+      "id": "handy-segura-caal",
+      "name": "Handy",
+      "surname": "Segura Caal",
+      "born": null,
+      "died": null,
+      "gender": "F",
+      "generation": 3,
+      "role": "Nieta",
+      "parents": ["gilberto-segura-de-la-cruz", "herminia-caal-de-segura"]
+    },
+    {
+      "id": "esperanza-cifuentes-de-segura",
+      "name": "Esperanza",
+      "surname": "Cifuentes de Segura",
+      "born": null,
+      "died": null,
+      "gender": "F",
+      "generation": 2,
+      "role": "Esposa de Waldemar"
+    },
+    {
+      "id": "karen-segura-cifuentes",
+      "name": "Karen",
+      "surname": "Segura Cifuentes",
+      "born": null,
+      "died": null,
+      "gender": "F",
+      "generation": 3,
+      "role": "Nieta",
+      "parents": ["waldemar-segura-de-la-cruz", "esperanza-cifuentes-de-segura"]
+    },
+    {
+      "id": "waldemarcito-segura-cifuentes",
+      "name": "Waldemarcito",
+      "surname": "Segura Cifuentes",
+      "born": null,
+      "died": null,
+      "gender": "M",
+      "generation": 3,
+      "role": "Nieto",
+      "parents": ["waldemar-segura-de-la-cruz", "esperanza-cifuentes-de-segura"]
+    },
+    {
+      "id": "julio-segura-cifuentes",
+      "name": "Julio",
+      "surname": "Segura Cifuentes",
+      "born": null,
+      "died": null,
+      "gender": "M",
+      "generation": 3,
+      "role": "Nieto",
+      "parents": ["waldemar-segura-de-la-cruz", "esperanza-cifuentes-de-segura"]
+    },
+    {
+      "id": "mariela-segura-cifuentes",
+      "name": "Mariela",
+      "surname": "Segura Cifuentes",
+      "born": null,
+      "died": null,
+      "gender": "F",
+      "generation": 3,
+      "role": "Nieta",
+      "parents": ["waldemar-segura-de-la-cruz", "esperanza-cifuentes-de-segura"]
+    },
+    {
+      "id": "maricela-segura-cifuentes",
+      "name": "Maricela",
+      "surname": "Segura Cifuentes",
+      "born": null,
+      "died": null,
+      "gender": "F",
+      "generation": 3,
+      "role": "Nieta",
+      "parents": ["waldemar-segura-de-la-cruz", "esperanza-cifuentes-de-segura"]
+    },
+    {
+      "id": "estela-maldonado-de-segura",
+      "name": "Estela",
+      "surname": "Maldonado de Segura",
+      "born": null,
+      "died": null,
+      "gender": "F",
+      "generation": 2,
+      "role": "Esposa de Gregorio"
+    },
+    {
+      "id": "geovanni-segura-maldonado",
+      "name": "Geovanni",
+      "surname": "Segura Maldonado",
+      "born": null,
+      "died": null,
+      "gender": "M",
+      "generation": 3,
+      "role": "Nieto",
+      "parents": ["gregorio-segura-de-la-cruz", "estela-maldonado-de-segura"]
+    },
+    {
+      "id": "oswald-segura-maldonado",
+      "name": "Oswald",
+      "surname": "Segura Maldonado",
+      "born": null,
+      "died": null,
+      "gender": "M",
+      "generation": 3,
+      "role": "Nieto",
+      "parents": ["gregorio-segura-de-la-cruz", "estela-maldonado-de-segura"]
+    },
+    {
+      "id": "aracely-segura-maldonado",
+      "name": "Aracely",
+      "surname": "Segura Maldonado",
+      "born": null,
+      "died": null,
+      "gender": "F",
+      "generation": 3,
+      "role": "Nieta",
+      "parents": ["gregorio-segura-de-la-cruz", "estela-maldonado-de-segura"]
+    },
+    {
+      "id": "sandrita-segura-maldonado",
+      "name": "Sandrita",
+      "surname": "Segura Maldonado",
+      "born": null,
+      "died": null,
+      "gender": "F",
+      "generation": 3,
+      "role": "Nieta",
+      "parents": ["gregorio-segura-de-la-cruz", "estela-maldonado-de-segura"]
+    },
+    {
+      "id": "janeth-segura-maldonado",
+      "name": "Janeth",
+      "surname": "Segura Maldonado",
+      "born": null,
+      "died": null,
+      "gender": "F",
+      "generation": 3,
+      "role": "Nieta",
+      "parents": ["gregorio-segura-de-la-cruz", "estela-maldonado-de-segura"]
+    },
+    {
+      "id": "guillermo-segura-de-la-cruz",
+      "name": "Guillermo",
+      "surname": "Segura de la Cruz",
+      "born": null,
+      "died": null,
+      "gender": "M",
+      "generation": 2,
+      "role": "Hijo",
+      "parents": ["jesus-segura-rosado", "engracia-de-la-cruz-garcia"]
+    },
+    {
+      "id": "edelmira-sagastume-de-segura",
+      "name": "Edelmira",
+      "surname": "Sagastume de Segura",
+      "born": null,
+      "died": null,
+      "gender": "F",
+      "generation": 2,
+      "role": "Esposa de Guillermo"
+    },
+    {
+      "id": "walfred-segura-sagastume",
+      "name": "Walfred",
+      "surname": "Segura Sagastume",
+      "born": null,
+      "died": null,
+      "gender": "M",
+      "generation": 3,
+      "role": "Nieto",
+      "parents": ["guillermo-segura-de-la-cruz", "edelmira-sagastume-de-segura"]
+    },
+    {
+      "id": "jenner-segura-sagastume",
+      "name": "Jenner",
+      "surname": "Segura Sagastume",
+      "born": null,
+      "died": null,
+      "gender": "M",
+      "generation": 3,
+      "role": "Nieto",
+      "parents": ["guillermo-segura-de-la-cruz", "edelmira-sagastume-de-segura"]
+    },
+    {
+      "id": "ricardo-segura-sagastume",
+      "name": "Ricardo",
+      "surname": "Segura Sagastume",
+      "born": null,
+      "died": null,
+      "gender": "M",
+      "generation": 3,
+      "role": "Nieto",
+      "parents": ["guillermo-segura-de-la-cruz", "edelmira-sagastume-de-segura"]
+    },
+    {
+      "id": "meybil-ortiz-de-segura",
+      "name": "Meybil",
+      "surname": "Ortiz de Segura",
+      "born": null,
+      "died": null,
+      "gender": "F",
+      "generation": 2,
+      "role": "Esposa de Jesús"
+    },
+    {
+      "id": "aldo-segura-ortiz",
+      "name": "Aldo",
+      "surname": "Segura Ortiz",
+      "born": null,
+      "died": null,
+      "gender": "M",
+      "generation": 3,
+      "role": "Nieto",
+      "parents": ["jesus-segura-de-la-cruz", "meybil-ortiz-de-segura"]
+    },
+    {
+      "id": "sheila-segura-ortiz",
+      "name": "Sheila",
+      "surname": "Segura Ortiz",
+      "born": null,
+      "died": null,
+      "gender": "F",
+      "generation": 3,
+      "role": "Nieta",
+      "parents": ["jesus-segura-de-la-cruz", "meybil-ortiz-de-segura"]
+    },
+    {
+      "id": "letty-garrido-de-segura",
+      "name": "Letty",
+      "surname": "Garrido de Segura",
+      "born": null,
+      "died": null,
+      "gender": "F",
+      "generation": 2,
+      "role": "Esposa de José Víctor"
+    },
+    {
+      "id": "victor-alfonso-segura-garrido",
+      "name": "Víctor Alfonso",
+      "surname": "Segura Garrido",
+      "born": null,
+      "died": null,
+      "gender": "M",
+      "generation": 3,
+      "role": "Nieto",
+      "parents": ["jose-victor-segura-de-la-cruz", "letty-garrido-de-segura"]
+    },
+    {
+      "id": "mabby-segura-garrido",
+      "name": "Mabby",
+      "surname": "Segura Garrido",
+      "born": null,
+      "died": null,
+      "gender": "F",
+      "generation": 3,
+      "role": "Nieta",
+      "parents": ["jose-victor-segura-de-la-cruz", "letty-garrido-de-segura"]
+    },
+    {
+      "id": "luis-fernando-segura-garrido",
+      "name": "Luis Fernando",
+      "surname": "Segura Garrido",
+      "born": null,
+      "died": null,
+      "gender": "M",
+      "generation": 3,
+      "role": "Nieto",
+      "parents": ["jose-victor-segura-de-la-cruz", "letty-garrido-de-segura"]
+    },
+    {
+      "id": "bayron-ordonez-lutin",
+      "name": "Bayron",
+      "surname": "Ordoñez Lutin",
+      "born": null,
+      "died": null,
+      "gender": "M",
+      "generation": 2,
+      "role": "Esposo de Luz Oralia"
+    },
+    {
+      "id": "jennifer-ordonez-segura",
+      "name": "Jennifer",
+      "surname": "Ordoñez Segura",
+      "born": null,
+      "died": null,
+      "gender": "F",
+      "generation": 3,
+      "role": "Nieta",
+      "parents": ["luz-oralia-segura-de-la-cruz", "bayron-ordonez-lutin"]
+    },
+    {
+      "id": "sergio-likez-espana",
+      "name": "Sergio",
+      "surname": "Likez España",
+      "born": null,
+      "died": null,
+      "gender": "M",
+      "generation": 2,
+      "role": "Esposo de Elsira"
+    },
+    {
+      "id": "sergio-segura-likez",
+      "name": "Sergio",
+      "surname": "Segura Likez",
+      "born": null,
+      "died": null,
+      "gender": "M",
+      "generation": 3,
+      "role": "Nieto",
+      "parents": ["elsira-azucena-segura-de-la-cruz", "sergio-likez-espana"]
+    },
+    {
+      "id": "elsira-segura-likez",
+      "name": "Elsira",
+      "surname": "Segura Likez",
+      "born": null,
+      "died": null,
+      "gender": "F",
+      "generation": 3,
+      "role": "Nieta",
+      "parents": ["elsira-azucena-segura-de-la-cruz", "sergio-likez-espana"]
+    },
+    {
+      "id": "jonny-segura-likez",
+      "name": "Jonny",
+      "surname": "Segura Likez",
+      "born": null,
+      "died": null,
+      "gender": "M",
+      "generation": 3,
+      "role": "Nieto",
+      "parents": ["elsira-azucena-segura-de-la-cruz", "sergio-likez-espana"]
+    },
+    {
+      "id": "dennis-segura-likez",
+      "name": "Dennis",
+      "surname": "Segura Likez",
+      "born": null,
+      "died": null,
+      "gender": "M",
+      "generation": 3,
+      "role": "Nieto",
+      "parents": ["elsira-azucena-segura-de-la-cruz", "sergio-likez-espana"]
+    }
+  ],
+  "unions": [
+    { "partners": ["felix-de-la-cruz-garcia", "tomasa-puga-garcia"] },
+    { "partners": ["jesus-segura-rosado", "engracia-de-la-cruz-garcia"] },
+    { "partners": ["antonio-segura-de-la-cruz", "juana-madrigal"] },
+    { "partners": ["antonio-segura-de-la-cruz", "rebeca-castellanos"] },
+    { "partners": ["antonio-segura-de-la-cruz", "maria-luz-najera"] },
+    { "partners": ["manuel-de-jesus-segura-de-la-cruz", "ofelia-pacay-de-segura"] },
+    { "partners": ["gilberto-segura-de-la-cruz", "herminia-caal-de-segura"] },
+    { "partners": ["waldemar-segura-de-la-cruz", "esperanza-cifuentes-de-segura"] },
+    { "partners": ["gregorio-segura-de-la-cruz", "estela-maldonado-de-segura"] },
+    { "partners": ["guillermo-segura-de-la-cruz", "edelmira-sagastume-de-segura"] },
+    { "partners": ["jesus-segura-de-la-cruz", "meybil-ortiz-de-segura"] },
+    { "partners": ["jose-victor-segura-de-la-cruz", "letty-garrido-de-segura"] },
+    { "partners": ["luz-oralia-segura-de-la-cruz", "bayron-ordonez-lutin"] },
+    { "partners": ["elsira-azucena-segura-de-la-cruz", "sergio-likez-espana"] }
+  ]
+}
