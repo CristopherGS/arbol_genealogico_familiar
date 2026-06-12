@@ -553,11 +553,14 @@ export default function FamilyTree3D() {
       </div>
 
       <section className="player-bar" aria-label="Controles de presentación">
-        <button type="button" onClick={() => moveSlide(-1)} aria-label="Anterior">‹</button>
-        <button type="button" className="play-button" onClick={togglePresentation}>
-          {isPlaying ? '❚❚ Pausa' : '▶ Reproducir'}
-        </button>
-        <button type="button" onClick={() => moveSlide(1)} aria-label="Siguiente">›</button>
+        <div className="player-nav">
+          <button type="button" className="player-btn" onClick={() => moveSlide(-1)} aria-label="Anterior">‹</button>
+          <button type="button" className="play-button" onClick={togglePresentation} aria-label={isPlaying ? 'Pausar' : 'Reproducir'}>
+            {isPlaying ? '❚❚' : '▶'}&nbsp;{isPlaying ? 'Pausar' : 'Reproducir'}
+          </button>
+          <button type="button" className="player-btn" onClick={() => moveSlide(1)} aria-label="Siguiente">›</button>
+        </div>
+
         <div className="progress-copy">
           <strong>
             {slideMode && currentSlide
@@ -571,9 +574,10 @@ export default function FamilyTree3D() {
               ? `${currentSlide.subtitle} · ${(slideIndex % slides.length) + 1} de ${slides.length}`
               : selected
                 ? roleLabel(selected)
-                : `${slides.length} momentos · familias completas al final`}
+                : `${slides.length} momentos · familias completas`}
           </span>
         </div>
+
         {isPlaying && currentDuration > 0 ? (
           <div className="countdown" title="Tiempo para el siguiente cambio">
             <svg viewBox="0 0 36 36" aria-hidden="true">
@@ -589,7 +593,8 @@ export default function FamilyTree3D() {
             <span>{Math.ceil(remaining)}</span>
           </div>
         ) : null}
-        <div className="speed-control" title="Segundos por diapositiva (las familias duran casi el doble)">
+
+        <div className="speed-control" title="Segundos por diapositiva">
           <button type="button" onClick={() => changeSpeed(-1)} aria-label="Más rápido">−</button>
           <span>{secondsPerSlide}s</span>
           <button type="button" onClick={() => changeSpeed(1)} aria-label="Más lento">+</button>

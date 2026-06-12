@@ -40,16 +40,16 @@ button {
   left: 24px;
   z-index: 10;
   pointer-events: none;
-  text-shadow: 0 2px 14px rgba(0, 0, 0, 0.62);
 }
 
 .eyebrow {
   margin-bottom: 6px;
-  font-size: 0.74rem;
+  font-size: 0.72rem;
   font-weight: 700;
-  letter-spacing: 0.16em;
+  letter-spacing: 0.18em;
   text-transform: uppercase;
   color: #d9c7a1;
+  opacity: 0.9;
 }
 
 .hud-top h1 {
@@ -57,14 +57,19 @@ button {
   font-size: clamp(1.45rem, 3.2vw, 2.65rem);
   line-height: 1.02;
   font-weight: 760;
-  color: #f4efe6;
+  background: linear-gradient(135deg, #f4efe6 20%, #d9c7a1 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  text-shadow: none;
+  filter: drop-shadow(0 2px 12px rgba(0, 0, 0, 0.7));
 }
 
 .hud-help {
   margin-top: 10px;
-  font-size: 0.78rem;
-  color: rgba(244, 239, 230, 0.55);
-  letter-spacing: 0.02em;
+  font-size: 0.76rem;
+  color: rgba(244, 239, 230, 0.42);
+  letter-spacing: 0.03em;
 }
 
 .top-actions {
@@ -77,22 +82,25 @@ button {
 }
 
 .ghost-btn {
-  padding: 10px 16px;
-  border: 1px solid rgba(217, 199, 161, 0.32);
-  border-radius: 8px;
-  background: rgba(15, 15, 15, 0.78);
+  padding: 9px 16px;
+  border: 1px solid rgba(217, 199, 161, 0.28);
+  border-radius: 10px;
+  background: rgba(8, 9, 12, 0.84);
   color: #f4efe6;
-  font-size: 0.82rem;
+  font-size: 0.8rem;
   font-weight: 600;
   letter-spacing: 0.04em;
   cursor: pointer;
-  transition: background 160ms ease, border-color 160ms ease, transform 160ms ease;
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  transition: background 150ms ease, border-color 150ms ease, transform 150ms ease, box-shadow 150ms ease;
 }
 
 .ghost-btn:hover {
-  border-color: rgba(217, 199, 161, 0.7);
-  background: rgba(217, 199, 161, 0.14);
+  border-color: rgba(217, 199, 161, 0.6);
+  background: rgba(217, 199, 161, 0.12);
   transform: translateY(-1px);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.35);
 }
 
 .audio-hint {
@@ -123,19 +131,21 @@ button {
 .slide-caption {
   position: absolute;
   left: 24px;
-  bottom: 118px;
+  bottom: 110px;
   z-index: 11;
   display: flex;
   align-items: center;
   gap: 14px;
-  max-width: min(420px, calc(100vw - 48px));
+  max-width: min(400px, calc(100vw - 48px));
   padding: 12px 16px 12px 12px;
-  border: 1px solid rgba(217, 199, 161, 0.24);
-  border-radius: 10px;
-  background: rgba(15, 15, 15, 0.85);
-  box-shadow: 0 16px 50px rgba(0, 0, 0, 0.5);
-  backdrop-filter: blur(10px);
-  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(217, 199, 161, 0.18);
+  border-radius: 14px;
+  background: rgba(8, 9, 12, 0.9);
+  box-shadow:
+    0 16px 48px rgba(0, 0, 0, 0.55),
+    0 1px 0 rgba(255, 255, 255, 0.05) inset;
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
   animation: slideUp 0.4s cubic-bezier(0.2, 0.8, 0.2, 1);
 }
 
@@ -179,58 +189,98 @@ button {
   to { opacity: 1; transform: translateY(0); }
 }
 
+/* ── Player bar ────────────────────────────────────────────────────────── */
 .player-bar {
   position: absolute;
   left: 50%;
   bottom: 24px;
   z-index: 12;
-  display: grid;
-  grid-template-columns: 42px minmax(92px, auto) 42px minmax(180px, 1fr);
+  display: flex;
   align-items: center;
-  width: min(660px, calc(100vw - 48px));
-  min-height: 72px;
-  padding: 12px;
-  border: 1px solid rgba(217, 199, 161, 0.24);
-  border-radius: 8px;
-  background: rgba(15, 15, 15, 0.88);
-  box-shadow: 0 20px 70px rgba(0, 0, 0, 0.45);
-  transform: translateX(-50%);
   gap: 10px;
+  width: min(720px, calc(100vw - 48px));
+  height: 70px;
+  padding: 0 14px;
+  border: 1px solid rgba(217, 199, 161, 0.16);
+  border-radius: 18px;
+  background: rgba(8, 9, 12, 0.93);
+  box-shadow:
+    0 24px 72px rgba(0, 0, 0, 0.6),
+    0 1px 0 rgba(255, 255, 255, 0.05) inset,
+    0 -1px 0 rgba(0, 0, 0, 0.4) inset;
+  transform: translateX(-50%);
+  backdrop-filter: blur(24px);
+  -webkit-backdrop-filter: blur(24px);
 }
 
-.player-bar button {
-  display: inline-grid;
-  min-width: 42px;
-  height: 42px;
+/* Navigation group: ‹ · play · › */
+.player-nav {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  flex-shrink: 0;
+}
+
+.player-nav::after {
+  content: '';
+  display: block;
+  width: 1px;
+  height: 30px;
+  background: rgba(217, 199, 161, 0.14);
+  margin-left: 8px;
+}
+
+.player-btn {
+  display: grid;
+  width: 36px;
+  height: 36px;
   place-items: center;
-  border: 1px solid rgba(217, 199, 161, 0.2);
+  border: 1px solid rgba(217, 199, 161, 0.14);
   border-radius: 8px;
-  background: rgba(255, 255, 255, 0.05);
-  color: #f4efe6;
+  background: rgba(255, 255, 255, 0.04);
+  color: rgba(244, 239, 230, 0.75);
+  font-size: 1.25rem;
+  line-height: 1;
   cursor: pointer;
-  transition: transform 160ms ease, background 160ms ease, border-color 160ms ease;
+  transition: transform 140ms ease, background 140ms ease, border-color 140ms ease, color 140ms ease;
 }
 
-.player-bar button:hover {
-  border-color: rgba(217, 199, 161, 0.56);
-  background: rgba(217, 199, 161, 0.12);
+.player-btn:hover {
+  border-color: rgba(217, 199, 161, 0.44);
+  background: rgba(217, 199, 161, 0.1);
+  color: #f4efe6;
   transform: translateY(-1px);
 }
 
-.player-bar .play-button {
-  padding: 0 22px;
-  background: #d9c7a1;
+.play-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 0 16px;
+  height: 38px;
+  border: 1px solid rgba(217, 199, 161, 0.55);
+  border-radius: 10px;
+  background: linear-gradient(145deg, #d9c7a1 0%, #c4ae85 100%);
   color: #171513;
+  font-size: 0.8rem;
   font-weight: 800;
+  letter-spacing: 0.02em;
+  cursor: pointer;
+  box-shadow: 0 3px 14px rgba(217, 199, 161, 0.2);
+  transition: transform 140ms ease, box-shadow 140ms ease, filter 140ms ease;
 }
 
-.player-bar .play-button:hover {
-  background: #f1dfbd;
+.play-button:hover {
+  filter: brightness(1.1);
+  transform: translateY(-1px);
+  box-shadow: 0 6px 22px rgba(217, 199, 161, 0.32);
 }
 
+/* Info area — title + subtitle */
 .progress-copy {
+  flex: 1;
   min-width: 0;
-  padding-left: 4px;
+  padding: 0 4px;
 }
 
 .progress-copy strong,
@@ -242,14 +292,96 @@ button {
 }
 
 .progress-copy strong {
-  font-size: 0.92rem;
+  font-size: 0.9rem;
+  font-weight: 700;
   color: #f4efe6;
 }
 
 .progress-copy span {
   margin-top: 3px;
-  font-size: 0.78rem;
-  color: rgba(244, 239, 230, 0.62);
+  font-size: 0.73rem;
+  color: rgba(244, 239, 230, 0.52);
+  letter-spacing: 0.01em;
+}
+
+/* ── Countdown ring ──────────────────────────────────────────────────── */
+.countdown {
+  position: relative;
+  flex-shrink: 0;
+  width: 46px;
+  height: 46px;
+}
+
+.countdown svg {
+  width: 46px;
+  height: 46px;
+  transform: rotate(-90deg);
+}
+
+.ring-bg {
+  fill: none;
+  stroke: rgba(255, 255, 255, 0.07);
+  stroke-width: 2.8;
+}
+
+.ring-fg {
+  fill: none;
+  stroke: #d9c7a1;
+  stroke-width: 2.8;
+  stroke-linecap: round;
+  filter: drop-shadow(0 0 5px rgba(217, 199, 161, 0.6));
+  transition: stroke-dasharray 0.12s linear;
+}
+
+.countdown span {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.71rem;
+  font-weight: 800;
+  color: #d9c7a1;
+  letter-spacing: -0.01em;
+}
+
+/* ── Speed control ───────────────────────────────────────────────────── */
+.speed-control {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  flex-shrink: 0;
+  padding: 0 2px;
+}
+
+.speed-control button {
+  display: grid;
+  width: 26px;
+  height: 26px;
+  place-items: center;
+  border: 1px solid rgba(217, 199, 161, 0.18);
+  border-radius: 6px;
+  background: rgba(255, 255, 255, 0.04);
+  color: rgba(244, 239, 230, 0.65);
+  font-size: 1rem;
+  line-height: 1;
+  cursor: pointer;
+  transition: background 140ms ease, border-color 140ms ease, color 140ms ease;
+}
+
+.speed-control button:hover {
+  background: rgba(217, 199, 161, 0.12);
+  border-color: rgba(217, 199, 161, 0.4);
+  color: #f4efe6;
+}
+
+.speed-control > span {
+  font-size: 0.74rem;
+  font-weight: 700;
+  color: rgba(244, 239, 230, 0.55);
+  min-width: 24px;
+  text-align: center;
+  letter-spacing: 0.02em;
 }
 
 .hud-panel {
@@ -793,13 +925,61 @@ button {
 
   .player-bar {
     bottom: 14px;
-    grid-template-columns: 38px minmax(82px, auto) 38px;
     width: calc(100vw - 28px);
-    min-height: 86px;
+    height: auto;
+    min-height: 58px;
+    padding: 10px 10px;
+    gap: 7px;
+    border-radius: 14px;
+    flex-wrap: wrap;
+  }
+
+  .player-nav {
+    flex-shrink: 0;
+  }
+
+  .player-nav::after {
+    height: 24px;
+    margin-left: 6px;
+  }
+
+  .player-btn {
+    width: 30px;
+    height: 30px;
+    font-size: 1.1rem;
+  }
+
+  .play-button {
+    height: 32px;
+    padding: 0 12px;
+    font-size: 0.75rem;
   }
 
   .progress-copy {
-    grid-column: 1 / -1;
-    padding-left: 2px;
+    flex: 0 0 100%;
+    order: 4;
+    padding: 0 2px 4px;
+  }
+
+  .countdown {
+    width: 40px;
+    height: 40px;
+    margin-left: auto;
+  }
+
+  .countdown svg {
+    width: 40px;
+    height: 40px;
+  }
+
+  .speed-control button {
+    width: 22px;
+    height: 22px;
+    font-size: 0.85rem;
+  }
+
+  .speed-control > span {
+    font-size: 0.7rem;
+    min-width: 20px;
   }
 }
