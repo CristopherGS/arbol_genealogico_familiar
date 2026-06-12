@@ -143,23 +143,18 @@ export default function PersonNode({ person, position, delay = 0, onSelect, sele
 
   useEffect(() => {
     if (!floatRef.current) return
-    gsap.to(floatRef.current.rotation, {
-      y: hovered ? 0.14 : 0,
-      duration: 0.45,
-      ease: 'power3.out',
-    })
     gsap.to(floatRef.current.scale, {
-      x: selected ? 1.12 : hovered ? 1.06 : 1,
-      y: selected ? 1.12 : hovered ? 1.06 : 1,
-      z: selected ? 1.12 : hovered ? 1.06 : 1,
-      duration: 0.35,
+      x: selected ? 1.1 : hovered ? 1.05 : 1,
+      y: selected ? 1.1 : hovered ? 1.05 : 1,
+      z: selected ? 1.1 : hovered ? 1.05 : 1,
+      duration: 0.38,
       ease: 'power2.out',
     })
   }, [hovered, selected])
 
   useFrame(({ clock }) => {
     if (!floatRef.current) return
-    floatRef.current.position.y = Math.sin(clock.elapsedTime * 0.85 + delay * 2) * 0.04
+    floatRef.current.position.y = Math.sin(clock.elapsedTime * 0.52 + delay * 2) * 0.015
   })
 
   const opacity = dimmed && !selected ? 0.3 : 1

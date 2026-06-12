@@ -5,6 +5,7 @@ import * as THREE from 'three'
 import gsap from 'gsap'
 import PersonNode from './PersonNode.jsx'
 import Connection from './Connection.jsx'
+import PhotoCollage from './PhotoCollage.jsx'
 import { buildEdges, computeLayout, LAYOUT_CONSTANTS } from '../utils/layout.js'
 import { getInitials, getPhotoCandidates } from '../utils/photos.js'
 import data from '../data/familyTree.json'
@@ -288,6 +289,7 @@ export default function FamilyTree3D() {
     return data.presentation?.secondsPerPerson || 6
   })
   const [remaining, setRemaining] = useState(0)
+  const [showCollage, setShowCollage] = useState(false)
 
   const people = data.people
   const unions = data.unions || []
@@ -438,7 +440,7 @@ export default function FamilyTree3D() {
         <pointLight position={[12, 6, -8]} intensity={0.4} color="#8aa3c2" />
 
         <Suspense fallback={null}>
-          <Stars radius={120} depth={50} count={1800} factor={3} fade speed={0.25} />
+          <Stars radius={120} depth={50} count={1000} factor={2.5} fade speed={0.18} />
           <Environment preset="city" />
 
           {overviewBox && (
@@ -545,6 +547,9 @@ export default function FamilyTree3D() {
 
       <div className="top-actions">
         <button type="button" onClick={resetView} className="ghost-btn">Vista general</button>
+        <button type="button" onClick={() => setShowCollage(true)} className="ghost-btn ghost-btn--photos">
+          Fotos
+        </button>
       </div>
 
       <section className="player-bar" aria-label="Controles de presentación">
@@ -594,6 +599,8 @@ export default function FamilyTree3D() {
       {audioBlocked && isPlaying && (
         <div className="audio-hint">Haz clic en cualquier lugar para activar el audio</div>
       )}
+
+      {showCollage && <PhotoCollage onClose={() => setShowCollage(false)} />}
 
       {/* En presentación: leyenda compacta que no tapa el árbol */}
       {slideMode && selected && currentSlide && (

@@ -54,151 +54,6 @@
       ]
     },
     {
-      "id": "antonio-segura-de-la-cruz",
-      "name": "Antonio",
-      "surname": "Segura de la Cruz",
-      "born": null,
-      "died": null,
-      "gender": "M",
-      "generation": 2,
-      "role": "Hijo",
-      "parents": ["jesus-segura-rosado", "engracia-de-la-cruz-garcia"],
-      "photos": [
-        "/photos/⁠Antonio Segura de la Cruz/img.png",
-        "/photos/⁠Antonio Segura de la Cruz/img_1.png"
-      ]
-    },
-    {
-      "id": "elsira-azucena-segura-de-la-cruz",
-      "name": "Elsira Azucena",
-      "surname": "Segura de la Cruz",
-      "born": null,
-      "died": null,
-      "gender": "F",
-      "generation": 2,
-      "role": "Hija",
-      "parents": ["jesus-segura-rosado", "engracia-de-la-cruz-garcia"],
-      "photos": [
-        "/photos/Elsira Azucena Segura de la Cruz/img.png",
-        "/photos/Elsira Azucena Segura de la Cruz/img_1.png",
-        "/photos/Elsira Azucena Segura de la Cruz/img_2.png",
-        "/photos/Elsira Azucena Segura de la Cruz/img_3.png"
-      ]
-    },
-    {
-      "id": "gilberto-segura-de-la-cruz",
-      "name": "Gilberto",
-      "surname": "Segura de la Cruz",
-      "born": null,
-      "died": null,
-      "gender": "M",
-      "generation": 2,
-      "role": "Hijo",
-      "parents": ["jesus-segura-rosado", "engracia-de-la-cruz-garcia"],
-      "photos": [
-        "/photos/Gilberto Segura de la Cruz/img.png",
-        "/photos/Gilberto Segura de la Cruz/img_1.png"
-      ]
-    },
-    {
-      "id": "gregorio-segura-de-la-cruz",
-      "name": "Gregorio",
-      "surname": "Segura de la Cruz",
-      "born": null,
-      "died": null,
-      "gender": "M",
-      "generation": 2,
-      "role": "Hijo",
-      "parents": ["jesus-segura-rosado", "engracia-de-la-cruz-garcia"],
-      "photos": [
-        "/photos/Gregorio Segura de la Cruz/img.png",
-        "/photos/Gregorio Segura de la Cruz/img_1.png",
-        "/photos/Gregorio Segura de la Cruz/img_2.png",
-        "/photos/Gregorio Segura de la Cruz/img_3.png",
-        "/photos/Gregorio Segura de la Cruz/img_4.png",
-        "/photos/Gregorio Segura de la Cruz/img_5.png",
-        "/photos/Gregorio Segura de la Cruz/img_6.png"
-      ]
-    },
-    {
-      "id": "jesus-segura-de-la-cruz",
-      "name": "Jesús",
-      "surname": "Segura de la Cruz",
-      "born": null,
-      "died": null,
-      "gender": "M",
-      "generation": 2,
-      "role": "Hijo",
-      "parents": ["jesus-segura-rosado", "engracia-de-la-cruz-garcia"],
-      "photos": [
-        "/photos/Jesús Segura de la Cruz/img.png",
-        "/photos/Jesús Segura de la Cruz/img_1.png"
-      ]
-    },
-    {
-      "id": "jose-victor-segura-de-la-cruz",
-      "name": "José Víctor",
-      "surname": "Segura de la Cruz",
-      "born": null,
-      "died": null,
-      "gender": "M",
-      "generation": 2,
-      "role": "Hijo",
-      "parents": ["jesus-segura-rosado", "engracia-de-la-cruz-garcia"],
-      "photos": [
-        "/photos/José Víctor Segura de la Cruz/img.png",
-        "/photos/José Víctor Segura de la Cruz/img_1.png",
-        "/photos/José Víctor Segura de la Cruz/img_2.png"
-      ]
-    },
-    {
-      "id": "luz-oralia-segura-de-la-cruz",
-      "name": "Luz Oralia",
-      "surname": "Segura de la Cruz",
-      "born": null,
-      "died": null,
-      "gender": "F",
-      "generation": 2,
-      "role": "Hija",
-      "parents": ["jesus-segura-rosado", "engracia-de-la-cruz-garcia"],
-      "photos": [
-        "/photos/Luz Oralia Segura de la Cruz/img.png",
-        "/photos/Luz Oralia Segura de la Cruz/img_1.png",
-        "/photos/Luz Oralia Segura de la Cruz/img_2.png"
-      ]
-    },
-    {
-      "id": "manuel-de-jesus-segura-de-la-cruz",
-      "name": "Manuel de Jesús",
-      "surname": "Segura de la Cruz",
-      "born": null,
-      "died": null,
-      "gender": "M",
-      "generation": 2,
-      "role": "Hijo",
-      "parents": ["jesus-segura-rosado", "engracia-de-la-cruz-garcia"],
-      "photos": [
-        "/photos/Manuel de Jesús Segura de la Cruz/img.png",
-        "/photos/Manuel de Jesús Segura de la Cruz/img_1.png",
-        "/photos/Manuel de Jesús Segura de la Cruz/img_2.png"
-      ]
-    },
-    {
-      "id": "waldemar-segura-de-la-cruz",
-      "name": "Waldemar",
-      "surname": "Segura de la Cruz",
-      "born": null,
-      "died": null,
-      "gender": "M",
-      "generation": 2,
-      "role": "Hijo",
-      "parents": ["jesus-segura-rosado", "engracia-de-la-cruz-garcia"],
-      "photos": [
-        "/photos/Waldemar Segura de la Cruz/img.png",
-        "/photos/Waldemar Segura de la Cruz/img_1.png"
-      ]
-    },
-    {
       "id": "adelina-segura-de-la-cruz",
       "name": "Adelina",
       "surname": "Segura de la Cruz",
@@ -207,7 +62,46 @@
       "gender": "F",
       "generation": 2,
       "role": "Hija",
+      "siblingOrder": 1,
       "parents": ["jesus-segura-rosado", "engracia-de-la-cruz-garcia"]
+    },
+    {
+      "id": "enrique-segura-alvarado",
+      "name": "Enrique",
+      "surname": "Segura Alvarado",
+      "born": null,
+      "died": null,
+      "gender": "M",
+      "generation": 3,
+      "role": "Nieto",
+      "parents": ["adelina-segura-de-la-cruz"]
+    },
+    {
+      "id": "julissa-segura-alvarado",
+      "name": "Julissa",
+      "surname": "Segura Alvarado",
+      "born": null,
+      "died": null,
+      "gender": "F",
+      "generation": 3,
+      "role": "Nieta",
+      "parents": ["adelina-segura-de-la-cruz"]
+    },
+    {
+      "id": "antonio-segura-de-la-cruz",
+      "name": "Antonio",
+      "surname": "Segura de la Cruz",
+      "born": null,
+      "died": null,
+      "gender": "M",
+      "generation": 2,
+      "role": "Hijo",
+      "siblingOrder": 2,
+      "parents": ["jesus-segura-rosado", "engracia-de-la-cruz-garcia"],
+      "photos": [
+        "/photos/⁠Antonio Segura de la Cruz/img.png",
+        "/photos/⁠Antonio Segura de la Cruz/img_1.png"
+      ]
     },
     {
       "id": "juana-madrigal",
@@ -339,26 +233,21 @@
       "parents": ["antonio-segura-de-la-cruz", "maria-luz-najera"]
     },
     {
-      "id": "enrique-segura-alvarado",
-      "name": "Enrique",
-      "surname": "Segura Alvarado",
+      "id": "manuel-de-jesus-segura-de-la-cruz",
+      "name": "Manuel de Jesús",
+      "surname": "Segura de la Cruz",
       "born": null,
       "died": null,
       "gender": "M",
-      "generation": 3,
-      "role": "Nieto",
-      "parents": ["adelina-segura-de-la-cruz"]
-    },
-    {
-      "id": "julissa-segura-alvarado",
-      "name": "Julissa",
-      "surname": "Segura Alvarado",
-      "born": null,
-      "died": null,
-      "gender": "F",
-      "generation": 3,
-      "role": "Nieta",
-      "parents": ["adelina-segura-de-la-cruz"]
+      "generation": 2,
+      "role": "Hijo",
+      "siblingOrder": 3,
+      "parents": ["jesus-segura-rosado", "engracia-de-la-cruz-garcia"],
+      "photos": [
+        "/photos/Manuel de Jesús Segura de la Cruz/img.png",
+        "/photos/Manuel de Jesús Segura de la Cruz/img_1.png",
+        "/photos/Manuel de Jesús Segura de la Cruz/img_2.png"
+      ]
     },
     {
       "id": "ofelia-pacay-de-segura",
@@ -426,6 +315,22 @@
       "parents": ["manuel-de-jesus-segura-de-la-cruz", "ofelia-pacay-de-segura"]
     },
     {
+      "id": "gilberto-segura-de-la-cruz",
+      "name": "Gilberto",
+      "surname": "Segura de la Cruz",
+      "born": null,
+      "died": null,
+      "gender": "M",
+      "generation": 2,
+      "role": "Hijo",
+      "siblingOrder": 4,
+      "parents": ["jesus-segura-rosado", "engracia-de-la-cruz-garcia"],
+      "photos": [
+        "/photos/Gilberto Segura de la Cruz/img.png",
+        "/photos/Gilberto Segura de la Cruz/img_1.png"
+      ]
+    },
+    {
       "id": "herminia-caal-de-segura",
       "name": "Herminia",
       "surname": "Caal de Segura",
@@ -467,6 +372,22 @@
       "generation": 3,
       "role": "Nieta",
       "parents": ["gilberto-segura-de-la-cruz", "herminia-caal-de-segura"]
+    },
+    {
+      "id": "waldemar-segura-de-la-cruz",
+      "name": "Waldemar",
+      "surname": "Segura de la Cruz",
+      "born": null,
+      "died": null,
+      "gender": "M",
+      "generation": 2,
+      "role": "Hijo",
+      "siblingOrder": 5,
+      "parents": ["jesus-segura-rosado", "engracia-de-la-cruz-garcia"],
+      "photos": [
+        "/photos/Waldemar Segura de la Cruz/img.png",
+        "/photos/Waldemar Segura de la Cruz/img_1.png"
+      ]
     },
     {
       "id": "esperanza-cifuentes-de-segura",
@@ -532,6 +453,27 @@
       "generation": 3,
       "role": "Nieta",
       "parents": ["waldemar-segura-de-la-cruz", "esperanza-cifuentes-de-segura"]
+    },
+    {
+      "id": "gregorio-segura-de-la-cruz",
+      "name": "Gregorio",
+      "surname": "Segura de la Cruz",
+      "born": null,
+      "died": null,
+      "gender": "M",
+      "generation": 2,
+      "role": "Hijo",
+      "siblingOrder": 6,
+      "parents": ["jesus-segura-rosado", "engracia-de-la-cruz-garcia"],
+      "photos": [
+        "/photos/Gregorio Segura de la Cruz/img.png",
+        "/photos/Gregorio Segura de la Cruz/img_1.png",
+        "/photos/Gregorio Segura de la Cruz/img_2.png",
+        "/photos/Gregorio Segura de la Cruz/img_3.png",
+        "/photos/Gregorio Segura de la Cruz/img_4.png",
+        "/photos/Gregorio Segura de la Cruz/img_5.png",
+        "/photos/Gregorio Segura de la Cruz/img_6.png"
+      ]
     },
     {
       "id": "estela-maldonado-de-segura",
@@ -607,6 +549,7 @@
       "gender": "M",
       "generation": 2,
       "role": "Hijo",
+      "siblingOrder": 7,
       "parents": ["jesus-segura-rosado", "engracia-de-la-cruz-garcia"]
     },
     {
@@ -653,6 +596,22 @@
       "parents": ["guillermo-segura-de-la-cruz", "edelmira-sagastume-de-segura"]
     },
     {
+      "id": "jesus-segura-de-la-cruz",
+      "name": "Jesús",
+      "surname": "Segura de la Cruz",
+      "born": null,
+      "died": null,
+      "gender": "M",
+      "generation": 2,
+      "role": "Hijo",
+      "siblingOrder": 8,
+      "parents": ["jesus-segura-rosado", "engracia-de-la-cruz-garcia"],
+      "photos": [
+        "/photos/Jesús Segura de la Cruz/img.png",
+        "/photos/Jesús Segura de la Cruz/img_1.png"
+      ]
+    },
+    {
       "id": "meybil-ortiz-de-segura",
       "name": "Meybil",
       "surname": "Ortiz de Segura",
@@ -683,6 +642,23 @@
       "generation": 3,
       "role": "Nieta",
       "parents": ["jesus-segura-de-la-cruz", "meybil-ortiz-de-segura"]
+    },
+    {
+      "id": "jose-victor-segura-de-la-cruz",
+      "name": "José Víctor",
+      "surname": "Segura de la Cruz",
+      "born": null,
+      "died": null,
+      "gender": "M",
+      "generation": 2,
+      "role": "Hijo",
+      "siblingOrder": 9,
+      "parents": ["jesus-segura-rosado", "engracia-de-la-cruz-garcia"],
+      "photos": [
+        "/photos/José Víctor Segura de la Cruz/img.png",
+        "/photos/José Víctor Segura de la Cruz/img_1.png",
+        "/photos/José Víctor Segura de la Cruz/img_2.png"
+      ]
     },
     {
       "id": "letty-garrido-de-segura",
@@ -728,6 +704,23 @@
       "parents": ["jose-victor-segura-de-la-cruz", "letty-garrido-de-segura"]
     },
     {
+      "id": "luz-oralia-segura-de-la-cruz",
+      "name": "Luz Oralia",
+      "surname": "Segura de la Cruz",
+      "born": null,
+      "died": null,
+      "gender": "F",
+      "generation": 2,
+      "role": "Hija",
+      "siblingOrder": 10,
+      "parents": ["jesus-segura-rosado", "engracia-de-la-cruz-garcia"],
+      "photos": [
+        "/photos/Luz Oralia Segura de la Cruz/img.png",
+        "/photos/Luz Oralia Segura de la Cruz/img_1.png",
+        "/photos/Luz Oralia Segura de la Cruz/img_2.png"
+      ]
+    },
+    {
       "id": "bayron-ordonez-lutin",
       "name": "Bayron",
       "surname": "Ordoñez Lutin",
@@ -747,6 +740,24 @@
       "generation": 3,
       "role": "Nieta",
       "parents": ["luz-oralia-segura-de-la-cruz", "bayron-ordonez-lutin"]
+    },
+    {
+      "id": "elsira-azucena-segura-de-la-cruz",
+      "name": "Elsira Azucena",
+      "surname": "Segura de la Cruz",
+      "born": null,
+      "died": null,
+      "gender": "F",
+      "generation": 2,
+      "role": "Hija",
+      "siblingOrder": 11,
+      "parents": ["jesus-segura-rosado", "engracia-de-la-cruz-garcia"],
+      "photos": [
+        "/photos/Elsira Azucena Segura de la Cruz/img.png",
+        "/photos/Elsira Azucena Segura de la Cruz/img_1.png",
+        "/photos/Elsira Azucena Segura de la Cruz/img_2.png",
+        "/photos/Elsira Azucena Segura de la Cruz/img_3.png"
+      ]
     },
     {
       "id": "sergio-likez-espana",
